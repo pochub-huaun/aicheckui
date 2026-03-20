@@ -3,8 +3,7 @@
 本文档详细介绍AI安全审计助手的各项功能及操作步骤，帮助用户快速掌握工具使用方法，高效完成AI资产扫描、报告管理等操作。
 
 ## **1. 软件安装**
-https://github.com/pochub-huaun/aicheckui 下载
-下载解压，直接运行，Macos需要 xattr -rd com.apple.quarantine /Applications/AI\ 安全审计助手.app 处理一下
+https://github.com/pochub-huaun/aicheckui 下载解压，直接运行，MacOS需要 xattr -rd com.apple.quarantine /Applications/AI\ 安全审计助手.app 处理一下
 
 ## **2. 下发扫描任务（远程主机扫描）**
 
